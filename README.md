@@ -2,9 +2,9 @@
 
 **Oregon Quant Group: 5-Week Asset Comparison Project**
 
-**Name:** [Raymond Chung]
-**My pair:** [NVDA] vs. [DUK]
-**Core question:** [Same market, opposite risk profiles]
+**Name:** Raymond Chung
+**My pair:** NVDA vs. DUK
+**Core question:** Same market, opposite risk profiles
 
 This is a starter template: a folder structure plus one notebook per week, with the deliverables laid out.
 **You write the code and the analysis.** Replace anything marked `[FILL IN]`.
